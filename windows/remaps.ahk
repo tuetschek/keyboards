@@ -81,14 +81,14 @@ p:: {
 
 ; --- F1-F4 swap: only while Sculpt mode is on ---
 #HotIf sculptMode
-MEDIA_PLAY_PAUSE::Send "{F1}"
-VOLUME_MUTE::Send "{F2}"
-VOLUME_DOWN::Send "{F3}"
-VOLUME_UP::Send "{F4}"
-F1::Send "{Media_Play_Pause}"
-F2::Send "{Volume_Mute}"
-F3::Send "{Volume_Down}"
-F4::Send "{Volume_Up}"
+*Media_Play_Pause::Send "{Blind}{F1}"
+*Volume_Mute::Send "{Blind}{F2}"
+*Volume_Down::Send "{Blind}{F3}"
+*Volume_Up::Send "{Blind}{F4}"
+*F1::Send "{Blind}{Media_Play_Pause}"
+*F2::Send "{Blind}{Volume_Mute}"
+*F3::Send "{Blind}{Volume_Down}"
+*F4::Send "{Blind}{Volume_Up}"
 #HotIf
 
 ; --- Periboard 805 Ergo: only while Periboard mode is on ---
