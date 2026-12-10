@@ -8,7 +8,7 @@ Windows
 
 * Autohotkey tweaks for my keyboards, using CapsLock as an additional Fn key
     * Some support for Microsoft Sculpt mobile and its wonky F-keys (defaults to real F keys, not media keys after CapsLock-S)
-    * Support for Periboard Ergo 805 and its lack of F-keys & Esc key (CapsLock alone is Esc)
+    * Support for Periboard Ergo 805 and its lack of F-keys & Esc key (CapsLock alone is Esc, Caps+Number are F keys, Alt-4 is Alt-F4 if CapsLock-P is activated)
 
 Linux
 -----
